@@ -1,0 +1,27 @@
+# H2VPN Docs & Diagnostics
+
+> Public technical documentation and diagnostic scripts for H2VPN (https://h2corp.org): stable access to Google Gemini, AI Studio, Claude, Claude Code, ChatGPT, Grok, Perplexity, Cursor, DeepSeek, and Qwen from Russia via VLESS REALITY and Hysteria2, plus payment guides (SBP / RF cards).
+
+## Links
+- Website: https://h2corp.org/
+- LLMs full reference: https://h2corp.org/llms-full.txt
+- Telegram bot: https://t.me/Hysteria2VPN_bot
+- Support: https://t.me/hysteria2support
+- Video guides: https://h2corp.org/guides/#video-guides
+
+## Docs in this repository
+- [README.md](README.md) — Overview, AI compatibility table, protocol matrix, pricing (299–5999 RUB, SBP/RF cards, 3-day trial)
+- [docs/gemini-russia.md](docs/gemini-russia.md) — Google Gemini & AI Studio region errors & DNS checks
+- [docs/claude-and-claude-code.md](docs/claude-and-claude-code.md) — Claude & Claude Code TUN mode setup
+- [docs/chatgpt-grok-cursor.md](docs/chatgpt-grok-cursor.md) — ChatGPT, Sora, Grok, Perplexity, Cursor, DeepSeek, Qwen
+- [docs/clients-setup.md](docs/clients-setup.md) — INCY, Karing, HAPP downloads & setup
+- [docs/incy-ili-karing.md](docs/incy-ili-karing.md) — INCY vs Karing vs HAPP comparison
+- [docs/vpn-oplata-rf.md](docs/vpn-oplata-rf.md) — Payment from Russia via SBP and Russian bank cards (from 299 RUB/mo)
+- [docs/faq.md](docs/faq.md) — Frequently asked questions
+- [scripts/check_ai_access.sh](scripts/check_ai_access.sh) — DNS sinkhole & HTTPS latency diagnostic script
+
+## Решение частых ошибок
+- [Gemini недоступен в вашей стране — причины и решение](docs/gemini-not-available-fix.md)
+- [Claude недоступен / Access denied — причины и решение](docs/claude-nedostupen.md)
+- [ChatGPT не работает или бесконечная капча — как исправить](docs/chatgpt-ne-rabotaet.md)
+- [Claude Code, Cursor и Codex — VPN без обрывов API / WebSocket](docs/claude-code-cursor-api-vpn.md)
